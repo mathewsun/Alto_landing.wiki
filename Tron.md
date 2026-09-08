@@ -1,5 +1,7 @@
 Tron node
 
+https://chatgpt.com/c/6a8ffab3-71c0-83ed-ba4e-372f137c78a8
+
 Вначале выполняем команды:
 
 sudo apt update
